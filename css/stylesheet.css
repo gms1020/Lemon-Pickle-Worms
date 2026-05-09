@@ -1,0 +1,19 @@
+@charset "UTF_8";
+
+body {
+	text-align: center;
+	background-image: url('../img/stars.gif');
+    background-attachment: fixed;
+}
+
+header {
+	display: flex;
+    justify-content: center;
+}
+
+
+.container {
+	margin-inline: 5%;
+	display: flexbox;
+    justify-content: center;
+}
